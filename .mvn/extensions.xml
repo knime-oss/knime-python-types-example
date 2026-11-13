@@ -8,6 +8,6 @@
     <extension>
         <groupId>com.nuance.clu.maven</groupId>
         <artifactId>maven-feature-branch-extension</artifactId>
-        <version>1.2.3.0034-c5d0852</version>
+        <version>1.2.4.0037-5db4513</version>
      </extension>
 </extensions>
